@@ -188,7 +188,10 @@ public:
 
                     property = state->properties()->get(nameID, true);
                     if (!property) {
-                        if (targetStateID == 0 && targetPartID != 0) {
+                        if (targetStateID != 0 && targetPartID != 0) {
+                            targetStateID = 0;
+                            continue;
+                        } else if (targetStateID == 0 && targetPartID != 0) {
                             targetPartID = 0;
                             targetStateID = stateID;
                             continue;
