@@ -609,21 +609,23 @@ public:
                 auto it = stringtable.find(resourceId);
                 if (it != stringtable.end()) {
                     string = it.value();
+                    property->setVariant(string);
                 } else {
+                    property->setVariant(resourceId);
                     break;
                 }
 
-                bool antialiased = string.contains(", Quality:Cleartype");
-                bool bold = string.contains(", bold");
-                bool underlined = string.contains(", underlined");
+                bool antialiased = string.contains("Quality:Cleartype", Qt::CaseInsensitive);
+                bool bold = string.contains("bold", Qt::CaseInsensitive);
+                bool underlined = string.contains("underline", Qt::CaseInsensitive);
 
-                QStringList split = string.split(',');
-                if (split.size() >= 2) {
+                QStringList split = string.split(", ");
+                if (split.size() < 2) {
                     break;
                 }
 
                 QString family = split.first();
-                int pointSize = split.at(2).toInt();
+                int pointSize = split.at(1).toInt();
 
                 QFont font(family, pointSize);
                 font.setBold(bold);
