@@ -250,8 +250,12 @@ public:
     void loadStringTables()
     {
         // 6 is STRINGTABLE
-        std::vector<wres::WinResource> rsrcs = resourceTree.findResource("6", "", "")->children();
-        for (wres::WinResource &res : rsrcs) {
+        wres::WinResource *stringtableRes = resourceTree.findResource("6", "", "");
+        if (!stringtableRes) {
+            return;
+        }
+
+        for (wres::WinResource &res : stringtableRes->children()) {
             if (Q_UNLIKELY(res.idType() != wres::WinResource::Numeric)) {
                 continue;
             }
