@@ -6,7 +6,6 @@ namespace VisualStyle
 // Property
 Property::Property(IDENTIFIER name, IDENTIFIER type, int resourceId)
     : QObject(nullptr)
-    , QVariant()
     , m_name(name)
     , m_type(type)
     , m_resourceId(resourceId)
@@ -33,19 +32,29 @@ void Property::setType(IDENTIFIER type)
     m_type = type;
 }
 
-QPixmap Property::imageFile() const
+QVariant Property::variant() const
 {
-    return m_imageFile;
+    return m_variant;
 }
 
-void Property::setImageFile(QPixmap imageFile)
+void Property::setVariant(QVariant variant)
 {
-    m_imageFile = imageFile;
+    m_variant = variant;
 }
 
 int Property::resourceId() const
 {
     return m_resourceId;
+}
+
+QVariant Property::resource() const
+{
+    return m_resource;
+}
+
+void Property::setResource(QVariant resource)
+{
+    m_resource = resource;
 }
 
 // PropertiesHandler

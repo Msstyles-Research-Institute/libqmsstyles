@@ -15,6 +15,7 @@
 #include <QtLogging>
 #include <QLoggingCategory>
 #include <QHash>
+#include <QFont>
 
 #include <wres/winlibrary.h>
 
@@ -246,6 +247,42 @@ public:
         return bmpData;
     }
 
+    void loadStringTables()
+    {
+        // 6 is STRINGTABLE
+        std::vector<wres::WinResource> rsrcs = resourceTree.findResource("6", "", "")->children();
+        for (wres::WinResource &res : rsrcs) {
+            if (Q_UNLIKELY(res.idType() != wres::WinResource::Numeric)) {
+                continue;
+            }
+            int resID = std::stoi(res.id());
+
+            for (wres::WinResource &resChild : res.children()) {
+                QByteArray data(resChild.offset(), resChild.size());
+
+                int offset = 0;
+                int readStrings = 0;
+                while (offset < data.size()) {
+                    // https://github.com/Msstyles-Research-Institute/pymstheme/blob/wip/rewrite/new/data.py#L255
+                    quint16 strlen = qFromLittleEndian<quint16>(data.sliced(offset, 2).constData());
+                    const char16_t *strdata = reinterpret_cast<const char16_t *>(data.sliced(offset + sizeof(quint16), strlen * 2).constData());
+
+                    QString string = QString::fromUtf16(strdata, strlen);
+                    if (string.isEmpty()) {
+                        offset += sizeof(quint16) + strlen * 2;
+                        readStrings += 1;
+                        continue;
+                    }
+
+                    stringtable.insert(16 * (resID - 1) + readStrings, string);
+
+                    offset += sizeof(quint16) + strlen * 2;
+                    readStrings += 1;
+                }
+            }
+        }
+    }
+
     void loadCMAP()
     {
         wres::WinResource res = resourceTree.findResource("CMAP", "CMAP", "")->children().at(0);
@@ -256,6 +293,7 @@ public:
             if (data[i] == 0 && data[i + 1] == 0) {
                 // to avoid grabbing null bytes and trying to make a name out of that
                 if (i - lastPos > 2) {
+                    // TODO FIXME: it's UTF-16
                     QString cname = QString::fromLocal8Bit(data.sliced(lastPos, i - lastPos)).replace('\x00', "");
                     classes.append(new Class((int)classes.length(), cname));
                 }
@@ -451,7 +489,7 @@ public:
                     list.append(qFromLittleEndian<quint32>(data.sliced(i * 4, 4).constData()));
                 }
 
-                property->setValue(list);
+                property->setVariant(QVariant::fromValue(list));
                 break;
             }
 
@@ -466,7 +504,7 @@ public:
                     list.append(QColor::fromRgb(r, g, b));
                 }
 
-                property->setValue(list);
+                property->setVariant(QVariant::fromValue(list));
                 break;
             }
 
@@ -478,12 +516,12 @@ public:
                     string.append(data.sliced(i, 1).constData());
                 }
 
-                property->setValue(string);
+                property->setVariant(string);
                 break;
             }
 
             case IDENTIFIER::FILENAME: {
-                property->setValue(resourceId);
+                property->setVariant(resourceId);
 
                 QString groupName;
                 QString fileType;
@@ -531,13 +569,13 @@ public:
                     image.reinterpretAsFormat(QImage::Format_ARGB32_Premultiplied);
                 }
 
-                property->setImageFile(QPixmap::fromImage(image));
+                property->setResource(QPixmap::fromImage(image));
                 break;
             }
 
             // TODO: DISKSTREAM isn't limited to only images.
             case IDENTIFIER::DISKSTREAM: {
-                property->setValue(resourceId);
+                property->setVariant(resourceId);
 
                 wres::WinResource streamRes = resourceTree.findResource("STREAM", std::to_string(resourceId), "")->children().at(0);
                 QByteArray imageData(streamRes.offset(), streamRes.size());
@@ -558,13 +596,45 @@ public:
                     break;
                 }
 
-                property->setImageFile(QPixmap::fromImage(image));
+                property->setResource(QPixmap::fromImage(image));
                 break;
             }
 
+            // TODO: look into what this is
             case IDENTIFIER::FILENAME_LITE:
+                break;
+
             case IDENTIFIER::FONT: {
-                property->setValue(qFromLittleEndian<quint8>(resourceId));
+                QString string;
+                auto it = stringtable.find(resourceId);
+                if (it != stringtable.end()) {
+                    string = it.value();
+                } else {
+                    break;
+                }
+
+                bool antialiased = string.contains(", Quality:Cleartype");
+                bool bold = string.contains(", bold");
+                bool underlined = string.contains(", underlined");
+
+                QStringList split = string.split(',');
+                if (split.size() >= 2) {
+                    break;
+                }
+
+                QString family = split.first();
+                int pointSize = split.at(2).toInt();
+
+                QFont font(family, pointSize);
+                font.setBold(bold);
+                font.setUnderline(underlined);
+                if (antialiased) {
+                    font.setStyleStrategy(QFont::PreferAntialias);
+                } else {
+                    font.setStyleStrategy(QFont::NoAntialias);
+                }
+
+                property->setResource(font);
                 break;
             }
 
@@ -573,18 +643,18 @@ public:
             case IDENTIFIER::ENUM:
             case IDENTIFIER::HIGHCONTRASTCOLORTYPE: {
                 if (resourceId == 0x0) {
-                    property->setValue(qFromLittleEndian<quint32>(data.sliced(0, 4).constData()));
+                    property->setVariant(qFromLittleEndian<quint32>(data.sliced(0, 4).constData()));
                 } else {
-                    property->setValue(0);
+                    property->setVariant(0);
                 }
                 break;
             }
 
             case IDENTIFIER::BOOLTYPE: {
                 if (resourceId == 0x0) {
-                    property->setValue(qFromLittleEndian<bool>(data.sliced(0, 4).constData()));
+                    property->setVariant(qFromLittleEndian<bool>(data.sliced(0, 4).constData()));
                 } else {
-                    property->setValue(false);
+                    property->setVariant(false);
                 }
                 break;
             }
@@ -595,9 +665,9 @@ public:
                     quint8 g = qFromLittleEndian<quint8>(data.sliced(1, 1).constData());
                     quint8 b = qFromLittleEndian<quint8>(data.sliced(2, 1).constData());
 
-                    property->setValue(QColor::fromRgb(r, g, b));
+                    property->setVariant(QColor::fromRgb(r, g, b));
                 } else {
-                    property->setValue(QColor());
+                    property->setVariant(QColor());
                 }
                 break;
             }
@@ -607,9 +677,9 @@ public:
                     quint32 x = qFromLittleEndian<quint32>(data.sliced(0, 4).constData());
                     quint32 y = qFromLittleEndian<quint32>(data.sliced(4, 4).constData());
 
-                    property->setValue(QPoint(x, y));
+                    property->setVariant(QVariant::fromValue(QPoint(x, y)));
                 } else {
-                    property->setValue(QPoint());
+                    property->setVariant(QVariant::fromValue(QPoint()));
                 }
                 break;
             }
@@ -621,9 +691,9 @@ public:
                     quint32 w = qFromLittleEndian<quint32>(data.sliced(8, 4).constData());
                     quint32 h = qFromLittleEndian<quint32>(data.sliced(12, 4).constData());
 
-                    property->setValue(QRect(x, y, w, h));
+                    property->setVariant(QVariant::fromValue(QRect(x, y, w, h)));
                 } else {
-                    property->setValue(QRect());
+                    property->setVariant(QVariant::fromValue(QRect()));
                 }
                 break;
             }
@@ -635,18 +705,16 @@ public:
                     quint32 t = qFromLittleEndian<quint32>(data.sliced(8, 4).constData());
                     quint32 b = qFromLittleEndian<quint32>(data.sliced(12, 4).constData());
 
-                    property->setValue(QMargins(l, t, r, b));
+                    property->setVariant(QVariant::fromValue(QMargins(l, t, r, b)));
                 } else {
-                    property->setValue(QMargins());
+                    property->setVariant(QVariant::fromValue(QMargins()));
                 }
                 break;
             }
 
             default: {
                 if (resourceId == 0x0) {
-                    property->setValue(data);
-                } else {
-                    property->setValue(QByteArray());
+                    property->setVariant(data);
                 }
                 break;
             }
@@ -738,7 +806,7 @@ public:
                         switch (property->type())
                         {
                             case IDENTIFIER::INTLIST: {
-                                QList<int> list = property->value<QList<int>>();
+                                QList<int> list = property->variant().value<QList<int>>();
                                 int count = list.size();
 
                                 dataSize = count * sizeof(quint32);
@@ -751,7 +819,7 @@ public:
                             }
 
                             case IDENTIFIER::COLORLIST: {
-                                QList<QColor> list = property->value<QList<QColor>>();
+                                QList<QColor> list = property->variant().value<QList<QColor>>();
                                 int count = list.size();
 
                                 dataSize = count * sizeof(quint8);
@@ -767,7 +835,7 @@ public:
                             }
 
                             case IDENTIFIER::STRING: {
-                                QString string = property->value<QString>();
+                                QString string = property->variant().value<QString>();
 
                                 dataSize = string.size() * sizeof(quint8);
                                 dataStream << (quint32)dataSize;
@@ -782,14 +850,14 @@ public:
                             case IDENTIFIER::HIGHCONTRASTCOLORTYPE: {
                                 dataSize = sizeof(quint32);
                                 dataStream << (quint32)dataSize;
-                                dataStream << (quint32)property->value<int>();
+                                dataStream << (quint32)property->variant().value<int>();
                                 break;
                             }
 
                             case IDENTIFIER::BOOLTYPE: {
                                 dataSize = sizeof(quint32);
                                 dataStream << (quint32)dataSize;
-                                dataStream << (quint32)property->value<bool>();
+                                dataStream << (quint32)property->variant().value<bool>();
                                 break;
                             }
 
@@ -797,7 +865,7 @@ public:
                                 dataSize = sizeof(quint8) * 3;
                                 dataStream << (quint32)dataSize;
 
-                                QColor color = property->value<QColor>();
+                                QColor color = property->variant().value<QColor>();
                                 dataStream << (quint8)color.red();
                                 dataStream << (quint8)color.green();
                                 dataStream << (quint8)color.blue();
@@ -809,7 +877,7 @@ public:
                                 dataSize = sizeof(quint32) * 2;
                                 dataStream << (quint32)dataSize;
 
-                                QPoint point = property->value<QPoint>();
+                                QPoint point = property->variant().value<QPoint>();
                                 dataStream << (quint32)point.x();
                                 dataStream << (quint32)point.y();
 
@@ -820,7 +888,7 @@ public:
                                 dataSize = sizeof(quint32) * 4;
                                 dataStream << (quint32)dataSize;
 
-                                QRect rect = property->value<QRect>();
+                                QRect rect = property->variant().value<QRect>();
                                 dataStream << (quint32)rect.x();
                                 dataStream << (quint32)rect.y();
                                 dataStream << (quint32)rect.width();
@@ -833,7 +901,7 @@ public:
                                 dataSize = sizeof(quint32) * 4;
                                 dataStream << (quint32)dataSize;
 
-                                QMargins margins = property->value<QMargins>();
+                                QMargins margins = property->variant().value<QMargins>();
                                 dataStream << (quint32)margins.left();
                                 dataStream << (quint32)margins.right();
                                 dataStream << (quint32)margins.top();
@@ -858,7 +926,7 @@ public:
     }
 
     // TODO: redo to not depend on existing classes perhaps
-    Style::Version getVersion()
+    void loadVersion()
     {
         bool foundDWMTouch = false;
         bool foundDWMPen = false;
@@ -884,17 +952,23 @@ public:
         }
 
         if (foundTaskBand2Light_Taskband2) {
-            return Style::Version::Windows11;
+            version = Style::Version::Windows11;
+            return;
         } else if (foundW8Taskband) {
-            return Style::Version::Windows8;
+            version = Style::Version::Windows8;
+            return;
         } else if (foundDWMTouch || foundDWMPen) {
-            return Style::Version::Windows10;
+            version = Style::Version::Windows10;
+            return;
         } else if (foundVistaQueryBuilder) {
-            return Style::Version::WindowsVista;
+            version = Style::Version::WindowsVista;
+            return;
         } else if (foundWizard05_Static) {
-            return Style::Version::WindowsLonghorn;
+            version = Style::Version::WindowsLonghorn;
+            return;
         } else {
-            return Style::Version::Windows7;
+            version = Style::Version::Windows7;
+            return;
         }
     }
 
@@ -907,6 +981,7 @@ public:
     bool readonly;
     QList<Class *> classes;
     QList<QString> variants;
+    QHash<int, QString> stringtable;
 
     wres::WinLibrary resourceTree;
 
@@ -956,9 +1031,14 @@ const QList<Class *> &Style::classes() const
     return d->classes;
 }
 
-const QList<QString> &Style::variants() const
+const QList<QString> &Style::variantNames() const
 {
     return d->variants;
+}
+
+const QHash<int, QString> &Style::stringTable() const
+{
+    return d->stringtable;
 }
 
 int Style::idForClass(QString name)
@@ -993,9 +1073,11 @@ bool Style::load()
         return false;
     }
 
+    d->loadStringTables();
+
     d->loadCMAP();
 
-    d->version = d->getVersion();
+    d->loadVersion();
 
     d->loadBCMAP();
     if (!d->readonly) {

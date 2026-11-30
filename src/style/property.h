@@ -11,7 +11,7 @@
 namespace VisualStyle
 {
 
-class Property : public QObject, public QVariant
+class Property : public QObject
 {
     Q_OBJECT
 public:
@@ -23,16 +23,21 @@ public:
     IDENTIFIER type() const;
     void setType(IDENTIFIER type);
 
-    QPixmap imageFile() const;
-    void setImageFile(QPixmap imageFile);
+    QVariant variant() const;
+    void setVariant(QVariant variant);
 
     int resourceId() const;
+    QVariant resource() const;
+    void setResource(QVariant resource);
 
 private:
     IDENTIFIER m_name;
     IDENTIFIER m_type;
-    QPixmap m_imageFile;
+
+    QVariant m_variant;
+
     int m_resourceId;
+    QVariant m_resource;
 };
 
 class PropertiesHandler : public QObject

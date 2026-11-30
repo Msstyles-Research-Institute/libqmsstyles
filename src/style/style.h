@@ -55,7 +55,8 @@ public:
     Version version() const;
 
     const QList<Class *> &classes() const;
-    const QList<QString> &variants() const;
+    const QList<QString> &variantNames() const;
+    const QHash<int, QString> &stringTable() const;
 
     int idForClass(QString name);
 

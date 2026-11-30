@@ -20,7 +20,7 @@ void ImageFileItem::paint(QPainter *painter)
         return;
     }
 
-    QPixmap pixmap = m_property->imageFile();
+    QPixmap pixmap = m_property->resource().value<QPixmap>();
     painter->drawPixmap(0, 0, pixmap.width(), pixmap.height(), pixmap);
 }
 
@@ -47,7 +47,7 @@ QString ImageFileItem::name() const
 
     return QString("%1_%2_%3_%4%5").arg(cls->name(), part->name(),state->name(),
                                         VisualStyle::NAMES.key((int)m_property->name()),
-                                        QString::number(m_property->value<int>()));
+                                        QString::number(m_property->variant().value<int>()));
 }
 
 void ImageFileItem::extractTo(QUrl path) const
@@ -56,7 +56,7 @@ void ImageFileItem::extractTo(QUrl path) const
         return;
     }
 
-    QPixmap pixmap = m_property->imageFile();
+    QPixmap pixmap = m_property->resource().value<QPixmap>();
     pixmap.save(path.toLocalFile());
 }
 
@@ -72,7 +72,7 @@ void ImageFileItem::setProperty(VisualStyle::Property *property)
         return;
     }
 
-    QPixmap pixmap = m_property->imageFile();
+    QPixmap pixmap = m_property->resource().value<QPixmap>();
     setImplicitWidth(pixmap.width());
     setImplicitHeight(pixmap.height());
     setTextureSize(pixmap.size());
