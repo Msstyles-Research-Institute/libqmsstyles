@@ -21,6 +21,6 @@ This library depends on [LibWres](https://github.com/The-Evil-Ass-Fountain-Opene
 
 ## Screenshots
 
-![uniko pushbutton](screenshots/Uniko_PUSHBUTTON.png)
+![Longhorn 4074 Jade Radiobutton](screenshots/LH4074Jade_Radiobutton.png)
 
-![aero dwmwindow](screenshots/Aero_DWMWindow.png)
+![Vista Beta 1 Games Rebar](screenshots/VB1_GamesRebar.png)
