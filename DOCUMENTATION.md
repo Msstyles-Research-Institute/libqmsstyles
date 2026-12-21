@@ -15,11 +15,19 @@ Each letter is separated by one null byte, while the names themselves are separa
 
 Base class map.
 
-This resource contains class inheritance information. The first 4 bytes are the amount of parent indexes. The data that follows is an `uint32` array.
+This resource contains class inheritance information. The first 4 bytes are the amount of parent indexes. The data that follows is an `uint32` array. The indices here are offset by the `globals` class' own index.
 
 ### MINCOLORDEPTH
 
 Pretty self explanatory.
+
+### STBL
+
+Symbol table?
+
+Contains the enumeration values, property IDs, and the names for each state and part IDs in a class.
+
+Only Longhorn (pre-reset and post-reset) seem to have this resource.
 
 ### VARIANT_*X*
 
@@ -79,8 +87,21 @@ The visual style structure is as follows:
 - Base class (this one will be the fallback for when the class doesn't have properties in a requested state/in the common state)
 - Class (example: `Button`)
 	- Common Properties (parts inherit props from here)
-	- Part (example: `PUSHBUTTON`)
+	- Part (example: `Push Button`)
 		- Common (states inherit props from here) 
-		- State (example: `NORMAL`)
+		- State (example: `Normal`)
 			- Property
 
+## Properties
+
+Explains some special properties and their behavior.
+
+### TRANSITIONDURATIONS
+
+An integer list containing the durations for each state (except state 1) transition.
+
+The first number in this list sets the total count of number in it. The second number sets how many durations there are per-group. The third number is a separator. This same number separates each group from eachother.
+
+A group represents one of the states. It is in descending order. (so, state 1, state 2, and so on). The size of a group is set by the duration count per-group found earlier. The first number in a group sets the duration for when the control enters the state it represents, the last number sets the duration for when the control leaves the state it represents. The purpose of durations inbetween the first and the last is unknown at the moment. They might also serve a different purpose depending on the control.
+
+Not all states treat their durations the same way, though. For example, `Button.PushButton(Defaulted Animating)`'s enter duration is used as the speed that the control switches between its default animating state and its default idle state.

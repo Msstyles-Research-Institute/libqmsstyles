@@ -1,0 +1,2 @@
+add_subdirectory(qmsstylestool)
+add_subdirectory(stbl2qmsstyles)

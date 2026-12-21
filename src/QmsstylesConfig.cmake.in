@@ -3,4 +3,5 @@
 include("${CMAKE_CURRENT_LIST_DIR}/Qmsstyles-targets.cmake")
 
 check_required_components(Qmsstyles)
+add_library(Qmsstyles@PROJECT_VERSION_MAJOR@::Qmsstyles ALIAS Qmsstyles)
 
