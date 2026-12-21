@@ -47,8 +47,20 @@ void QmsstylesBackend::load(QString path)
         case Qmsstyles::SS_UNKNOWN:
             m_currentStyleStandard = "Unknown";
             break;
-        case Qmsstyles::SS_WINLONGHORN:
-            m_currentStyleStandard = "Windows Longhorn";
+        case Qmsstyles::SS_WINXP:
+            m_currentStyleStandard = "Windows XP";
+            break;
+        case Qmsstyles::SS_WINLONGHORN_4008:
+            m_currentStyleStandard = "Windows Longhorn 4008";
+            break;
+        case Qmsstyles::SS_WINLONGHORN_4039:
+            m_currentStyleStandard = "Windows Longhorn 4039";
+            break;
+        case Qmsstyles::SS_WINLONGHORN_4074:
+            m_currentStyleStandard = "Windows Longhorn 4074";
+            break;
+        case Qmsstyles::SS_WINLONGHORN_O13:
+            m_currentStyleStandard = "Windows Longhorn Omega 13";
             break;
         case Qmsstyles::SS_WINVISTAB1:
             m_currentStyleStandard = "Windows Vista Beta 1";
@@ -169,7 +181,7 @@ void QmsstylesBackend::setCurrentElement(QModelIndex index)
     m_propertiesModel->setState(m_currentStyle->getState(classIdx, partIdx, stateIdx));
 
     if (m_imageFileItem) {
-        const QList<Qmsstyles::PropertyId> ids = {
+        QList<Qmsstyles::PropertyId> ids = {
             Qmsstyles::PID_IMAGEFILE,
             Qmsstyles::PID_IMAGEFILE1,
             Qmsstyles::PID_IMAGEFILE2,
@@ -179,8 +191,12 @@ void QmsstylesBackend::setCurrentElement(QModelIndex index)
             Qmsstyles::PID_IMAGEFILE6,
             Qmsstyles::PID_IMAGEFILE7,
             Qmsstyles::PID_GLYPHIMAGEFILE,
-            Qmsstyles::PID_DISKSTREAM,
         };
+        if (m_currentStyle->standard() < Qmsstyles::SS_WINVISTAB2) {
+            ids.append(Qmsstyles::PID_BITMAPREF);
+        } else {
+            ids.append(Qmsstyles::PID_STREAM);
+        }
 
         for (Qmsstyles::PropertyId id : ids) {
             Qmsstyles::Property *prop = m_currentStyle->getProperty(classIdx, partIdx, stateIdx, id);

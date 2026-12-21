@@ -55,7 +55,7 @@ Window {
         fileMode: FileDialog.SaveFile
         nameFilters: [ "Image files (*.png *.bmp)" ]
         acceptLabel: "Extract"
-        defaultSuffix: backend.currentStyleStandard <= 2 ? ".bmp" : ".png"
+        defaultSuffix: backend.currentStyleStandard <= 6 ? ".bmp" : ".png"
         currentFile: imageFileItem.name
         onAccepted: {
             imageFileItem.extractTo(selectedFile);
@@ -429,14 +429,16 @@ Window {
                     spacing: 0
 
                     QQC2.TabBar {
+                        id: tabBar
+
                         Layout.fillWidth: true
                         Layout.preferredHeight: 23
 
                         currentIndex: imageFileItem.currentIndex
-                        onCurrentIndexChanged: imageFileItem.currentIndex = currentIndex;
+                        onCurrentIndexChanged: imageFileItem.currentIndex = Math.min(0, currentIndex);
 
                         Repeater {
-                            model: imageFileItem.imageFiles.length
+                            model: imageFileItem.imageFiles.length > 1 ? imageFileItem.imageFiles.length : 0
                             delegate: QQC2.TabButton {
                                 required property var model
 

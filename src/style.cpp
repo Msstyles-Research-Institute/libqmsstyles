@@ -264,19 +264,6 @@ public:
                 int padding = qCeil((qreal)propertySize / 8.0) * 8 - propertySize;
                 int nextOffset = offset + propertySize + padding;
 
-                // check if it's valid
-                {
-                    if (nameID > (quint32)PID_ATLASRECT || nameID < (quint32)PID_DIBDATA) {
-                        offset = nextOffset;
-                        continue;
-                    }
-
-                    if (typeID > (quint32)PID_ATLASRECT || typeID < (quint32)PID_DIBDATA) {
-                        offset = nextOffset;
-                        continue;
-                    }
-                }
-
                 Class *parentClass = q->getClass((qint32)classID);
                 if (!parentClass) { // this should be VERY unlikely
                     parentClass = new Class((qint32)classID, "");
@@ -381,7 +368,7 @@ public:
 
                 QString groupName;
                 QString fileType;
-                if (standard <= SS_WINVISTAB1) {
+                if (standard <= SS_WINVISTAB2) {
                     groupName = "2"; // Bitmap
                     fileType = "BMP";
                 } else {
@@ -400,7 +387,7 @@ public:
                 QByteArray imageData(imageRes.offset(), imageRes.size());
 
                 QList<quint8> pixelAlpha;
-                if (standard <= SS_WINVISTAB1) {
+                if (standard <= SS_WINVISTAB2) {
                     imageData = dibToBmp(imageData, &pixelAlpha);
                 }
 
@@ -410,7 +397,7 @@ public:
                     break;
                 }
 
-                if (standard <= SS_WINVISTAB1) {
+                if (standard <= SS_WINVISTAB2) {
                     image.reinterpretAsFormat(QImage::Format_ARGB32);
                     image.flip(Qt::Vertical);
 
@@ -436,11 +423,23 @@ public:
                 break;
             }
 
-            // TODO: DISKSTREAM isn't limited to only images.
+            case PID_BITMAPREF:
             case PID_DISKSTREAM: {
                 property->setVariant(resourceId);
+                // DISKSTREAM is BAMLSTREAM
+                // BITMAPREF is PNGSTREAM
+                if (standard < SS_WINVISTAB2 && property->type() != PID_BITMAPREF) {
+                    break;
+                }
 
-                wres::WinResource streamRes = resourceTree.findResource("STREAM", std::to_string(resourceId), "")->children().at(0);
+                QString groupName;
+                if (standard < SS_WINLONGHORN_4039) {
+                    groupName = "BLOB";
+                } else {
+                    groupName = "STREAM";
+                }
+
+                wres::WinResource streamRes = resourceTree.findResource(groupName.toStdString(), std::to_string(resourceId), "")->children().at(0);
                 QByteArray imageData(streamRes.offset(), streamRes.size());
 
                 QImage image;
@@ -784,20 +783,24 @@ public:
     {
         bool fDWMTouch = false;
         bool fDWMPen = false;
+        bool fSmallTravelFwd = false;
         bool fShowDesktop8 = false;
         bool fW8Taskband = false;
         bool fQueryBuilder = false;
         bool fTaskBand2Light_Taskband2 = false;
         bool fWizard05 = false;
-        bool fAnimationButton = false;
+        bool fAeroWizard = false;
+        bool fAnimation = false;
+        bool fCredDialog = false;
+        bool fTaskDialog = false;
 
         for (Class *cls : classes) {
             if (cls->name() == "DWMTouch") {
                 fDWMTouch = true;
             } else if (cls->name() == "DWMPen") {
                 fDWMPen = true;
-            } else if (cls->name() == "AnimationButton") {
-                fAnimationButton = true;
+            } else if (cls->name() == "SmallTravelFwd::AnimationButton") {
+                fSmallTravelFwd = true;
             } else if (cls->name() == "ShowDesktop8::ShowDesktop") {
                 fShowDesktop8 = true;
             } else if (cls->name() == "W8::TaskbandExtendedUI") {
@@ -808,31 +811,46 @@ public:
                 fTaskBand2Light_Taskband2 = true;
             } else if (cls->name().contains("Wizard05")) {
                 fWizard05 = true;
+            } else if (cls->name() == "Animation") {
+                fAnimation = true;
+            } else if (cls->name() == "AeroWizard") {
+                fAeroWizard = true;
+            } else if (cls->name() == "CredDialog") {
+                fCredDialog = true;
+            } else if (cls->name() == "TaskDialog") {
+                fTaskDialog = true;
             }
         }
 
         if (fTaskBand2Light_Taskband2) {
             standard = SS_WIN11;
-            return;
         } else if (fShowDesktop8) {
             standard = SS_WIN8DP;
-            return;
         } else if (fW8Taskband) {
             standard = SS_WIN8;
-            return;
         } else if (fDWMTouch || fDWMPen) {
             standard = SS_WIN10;
-            return;
+        } else if (fCredDialog) {
+            standard = SS_WINVISTAB2;
         } else if (fQueryBuilder) {
             standard = SS_WINVISTA;
-            return;
         } else if (fWizard05) {
-            standard = fAnimationButton ? SS_WINLONGHORN : SS_WINVISTAB1;
-            return;
+            if (fAeroWizard) {
+                standard = SS_WINVISTAB1;
+            } else if (fTaskDialog) {
+                standard = SS_WINLONGHORN_O13;
+            } else if (fAnimation) {
+                standard = SS_WINLONGHORN_4074;
+            } else if (fSmallTravelFwd) {
+                standard = SS_WINLONGHORN_4039;
+            } else {
+                standard = SS_WINLONGHORN_4008;
+            }
         } else {
             standard = SS_WIN7;
-            return;
         }
+
+        return;
     }
 
     bool invalid;

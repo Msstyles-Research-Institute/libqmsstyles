@@ -384,10 +384,16 @@ int main(int argc, char **argv)
 		Class cls{strWeirdLower(className)};
 
 		if (targetStandard == "Unknown") {
-			if (className.contains("AnimationButton", Qt::CaseInsensitive)) {
-				targetStandard = "WinLonghorn";
-			} else if (className.contains("Wizard05", Qt::CaseInsensitive)) {
+			if (className.contains("Animation", Qt::CaseInsensitive)) {
+				targetStandard = "WinLonghorn_4074";
+			} else if (className.contains("PresentationFramework", Qt::CaseInsensitive)) {
+				targetStandard = "WinLonghorn_4039";
+			} else if (className.contains("CredDialog", Qt::CaseInsensitive)) {
+				targetStandard = "WinVistaB2";
+			} else if (className.contains("AeroWizard", Qt::CaseInsensitive)) {
 				targetStandard = "WinVistaB1";
+			} else if (className.contains("Wizard05", Qt::CaseInsensitive)) {
+				targetStandard = "WinLonghorn_4008";
 			}
 		}
 

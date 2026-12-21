@@ -1952,6 +1952,6 @@
         ]
     },
     "Description": "Generated with stbl2qmsstyles.",
-    "Name": "Windows Longhorn 4074 and later definitions",
-    "TargetStandard": "WinLonghorn_4074L"
+    "Name": "Windows Longhorn 4074 definitions",
+    "TargetStandard": "WinLonghorn_4074"
 }

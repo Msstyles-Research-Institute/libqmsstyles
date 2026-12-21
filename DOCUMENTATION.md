@@ -95,7 +95,7 @@ The visual style structure is as follows:
 - Base class (this one will be the fallback for when the class doesn't have properties in a requested state/in the common state)
 - Class (example: `Button`)
 	- Common Properties (parts inherit props from here)
-	- Part (example: `Push Button`)
+	- Part (example: `Pushbutton`)
 		- Common (states inherit props from here) 
 		- State (example: `Normal`)
 			- Property
@@ -112,4 +112,4 @@ The first number in this list sets the total count of number in it. The second n
 
 A group represents one of the states. It is in descending order. (so, state 1, state 2, and so on). The size of a group is set by the duration count per-group found earlier. The first number in a group sets the duration for when the control enters the state it represents, the last number sets the duration for when the control leaves the state it represents. The purpose of durations inbetween the first and the last is unknown at the moment. They might also serve a different purpose depending on the control.
 
-Not all states treat their durations the same way, though. For example, `Button.PushButton(Defaulted Animating)`'s enter duration is used as the speed that the control switches between its default animating state and its default idle state.
+Not all states treat their durations the same way, though. For example, `Button.Pushbutton(Defaulted_animating)`'s enter duration is used as the speed that the control switches between its default animating state and its default idle state.

@@ -178,16 +178,8 @@ QString PropertiesModel::getName(Qmsstyles::Property *property) const
     QString prefix;
     QmsstylesBackend *backend = qobject_cast<QmsstylesBackend *>(parent());
 
-    const char *cname = nullptr;
-    if (backend->currentStyle()->standard() < Qmsstyles::SS_WINVISTAB2 && backend->currentStyle()->standard() > Qmsstyles::SS_WINXP) {
-        cname = QMetaEnum::fromType<Qmsstyles::LHPropertyId>().valueToKey((int)property->name());
-        prefix = "LHPID_";
-    }
-
-    if (!cname) {
-        cname = QMetaEnum::fromType<Qmsstyles::PropertyId>().valueToKey(property->name());
-        prefix = "PID_";
-    }
+    const char *cname = QMetaEnum::fromType<Qmsstyles::PropertyId>().valueToKey(property->name());
+    prefix = "PID_";
 
     QString name = QString::fromUtf8(cname);
     name.replace(prefix, "");
@@ -236,8 +228,8 @@ QString PropertiesModel::getValueStr(Qmsstyles::Property *property) const
         break;
     }
     case Qmsstyles::PID_DISKSTREAM:
-    case Qmsstyles::LHPID_D3DXSTREAM:
-    case Qmsstyles::LHPID_PNGSTREAM:
+    case Qmsstyles::PID_BITMAPREF: // this and the next one are for Vista Beta 1 and lower
+    case Qmsstyles::PID_STREAM:
     case Qmsstyles::PID_FILENAME:
         string = QString::number(property->resourceId());
         break;

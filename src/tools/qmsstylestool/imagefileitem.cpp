@@ -120,10 +120,6 @@ int ImageFileItem::currentIndex() const
 
 void ImageFileItem::setCurrentIndex(int currentIndex)
 {
-    if (m_currentIndex == currentIndex) {
-        return;
-    }
-
     m_currentIndex = currentIndex;
     Q_EMIT currentIndexChanged();
 
@@ -157,9 +153,7 @@ void ImageFileItem::addProperty(Qmsstyles::Property *property)
     m_properties.append(property);
     Q_EMIT imageFilesChanged();
 
-    if (m_properties.size() == 1) {
-        setCurrentIndex(0);
-    }
+    setCurrentIndex(0);
 }
 
 void ImageFileItem::clear()

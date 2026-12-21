@@ -1,0 +1,4035 @@
+{
+    "Author": "catpswin56",
+    "Definitions": {
+        "Addressband": [
+            {
+                "Id": "1",
+                "Name": "Abbackground"
+            }
+        ],
+        "Aerowizard": [
+            {
+                "Id": "1",
+                "Name": "Titlebar",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Backbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Disabled",
+                    "4": "Pressed"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Headerarea",
+                "States": {
+                    "1": "Nomargin"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Contentarea",
+                "States": {
+                    "1": "Nomargin"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Commandarea"
+            },
+            {
+                "Id": "6",
+                "Name": "Button"
+            }
+        ],
+        "Aerowizardstyle": [
+            {
+                "Id": "1",
+                "Name": "Titlebar"
+            },
+            {
+                "Id": "2",
+                "Name": "Backbutton"
+            },
+            {
+                "Id": "3",
+                "Name": "Headerarea"
+            },
+            {
+                "Id": "4",
+                "Name": "Contentarea"
+            },
+            {
+                "Id": "5",
+                "Name": "Commandarea"
+            },
+            {
+                "Id": "6",
+                "Name": "Button"
+            }
+        ],
+        "Alttab": [
+            {
+                "Id": "1",
+                "Name": "Hoverrect"
+            },
+            {
+                "Id": "2",
+                "Name": "Focusrect"
+            },
+            {
+                "Id": "3",
+                "Name": "Windowtext"
+            },
+            {
+                "Id": "4",
+                "Name": "Apptext"
+            },
+            {
+                "Id": "5",
+                "Name": "Shadow"
+            },
+            {
+                "Id": "6",
+                "Name": "Focushoverrect"
+            }
+        ],
+        "Animation": [
+            {
+                "Id": "1",
+                "Name": "Main"
+            },
+            {
+                "Id": "2",
+                "Name": "Intro"
+            }
+        ],
+        "Breadcrumbbar": [
+            {
+                "Id": "1",
+                "Name": "Bcboverflowchevron"
+            }
+        ],
+        "Button": [
+            {
+                "Id": "1",
+                "Name": "Pushbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled",
+                    "5": "Defaulted",
+                    "6": "Defaulted_animating"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Radiobutton",
+                "States": {
+                    "1": "Uncheckednormal",
+                    "2": "Uncheckedhot",
+                    "3": "Uncheckedpressed",
+                    "4": "Uncheckeddisabled",
+                    "5": "Checkednormal",
+                    "6": "Checkedhot",
+                    "7": "Checkedpressed",
+                    "8": "Checkeddisabled"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Checkbox",
+                "States": {
+                    "1": "Uncheckednormal",
+                    "10": "Mixedhot",
+                    "11": "Mixedpressed",
+                    "12": "Mixeddisabled",
+                    "2": "Uncheckedhot",
+                    "3": "Uncheckedpressed",
+                    "4": "Uncheckeddisabled",
+                    "5": "Checkednormal",
+                    "6": "Checkedhot",
+                    "7": "Checkedpressed",
+                    "8": "Checkeddisabled",
+                    "9": "Mixednormal"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Groupbox",
+                "States": {
+                    "1": "Normal",
+                    "2": "Disabled"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Userbutton"
+            },
+            {
+                "Id": "6",
+                "Name": "Commandlink",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled",
+                    "5": "Defaulted",
+                    "6": "Defaulted_animating"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Commandlinkglyph",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled",
+                    "5": "Defaulted",
+                    "6": "Defaulted_animating"
+                }
+            }
+        ],
+        "Buttonstyle": [
+            {
+                "Id": "1",
+                "Name": "Pushbutton"
+            },
+            {
+                "Id": "2",
+                "Name": "Radiobutton"
+            },
+            {
+                "Id": "3",
+                "Name": "Checkbox"
+            },
+            {
+                "Id": "4",
+                "Name": "Groupbox"
+            },
+            {
+                "Id": "5",
+                "Name": "Userbutton"
+            },
+            {
+                "Id": "6",
+                "Name": "Commandlink"
+            },
+            {
+                "Id": "7",
+                "Name": "Commandlinkglyph"
+            }
+        ],
+        "Clock": [
+            {
+                "Id": "0",
+                "Name": "Default",
+                "States": {
+                    "1": "Normal"
+                }
+            },
+            {
+                "Id": "1",
+                "Name": "Time"
+            }
+        ],
+        "Combobox": [
+            {
+                "Id": "1",
+                "Name": "Dropdownbutton"
+            },
+            {
+                "Id": "2",
+                "Name": "Background"
+            },
+            {
+                "Id": "3",
+                "Name": "Transparentbackground",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Disabled",
+                    "4": "Focused"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Border",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Focused",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Readonly",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Dropdownbuttonright",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Dropdownbuttonleft",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Cuebanner",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            }
+        ],
+        "Comboboxstyle": [
+            {
+                "Id": "1",
+                "Name": "Dropdownbutton"
+            },
+            {
+                "Id": "2",
+                "Name": "Background"
+            },
+            {
+                "Id": "3",
+                "Name": "Transparentbackground"
+            },
+            {
+                "Id": "4",
+                "Name": "Border"
+            },
+            {
+                "Id": "5",
+                "Name": "Readonly"
+            },
+            {
+                "Id": "6",
+                "Name": "Dropdownbuttonright"
+            },
+            {
+                "Id": "7",
+                "Name": "Dropdownbuttonleft"
+            },
+            {
+                "Id": "8",
+                "Name": "Cuebanner"
+            }
+        ],
+        "Commandmodule": [
+            {
+                "Id": "1",
+                "Name": "Modulebackground"
+            },
+            {
+                "Id": "2",
+                "Name": "Taskbutton"
+            },
+            {
+                "Id": "3",
+                "Name": "Splitbuttonleft"
+            },
+            {
+                "Id": "4",
+                "Name": "Splitbuttonright"
+            },
+            {
+                "Id": "5",
+                "Name": "Menuglyph"
+            }
+        ],
+        "Controlpanel": [
+            {
+                "Id": "1",
+                "Name": "Navigationpane"
+            },
+            {
+                "Id": "2",
+                "Name": "Contentpane"
+            },
+            {
+                "Id": "3",
+                "Name": "Navigationpanelabel"
+            },
+            {
+                "Id": "4",
+                "Name": "Contentpanelabel"
+            },
+            {
+                "Id": "5",
+                "Name": "Title"
+            },
+            {
+                "Id": "6",
+                "Name": "Bodytext"
+            },
+            {
+                "Id": "7",
+                "Name": "Helplink",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Tasklink",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Grouptext"
+            },
+            {
+                "Id": "10",
+                "Name": "Contentlink",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "11",
+                "Name": "Largecommandarea"
+            },
+            {
+                "Id": "12",
+                "Name": "Smallcommandarea"
+            },
+            {
+                "Id": "13",
+                "Name": "Button"
+            }
+        ],
+        "Controlpanelstyle": [
+            {
+                "Id": "1",
+                "Name": "Navigationpane"
+            },
+            {
+                "Id": "2",
+                "Name": "Contentpane"
+            },
+            {
+                "Id": "3",
+                "Name": "Navigationpanelabel"
+            },
+            {
+                "Id": "4",
+                "Name": "Contentpanelabel"
+            },
+            {
+                "Id": "5",
+                "Name": "Title"
+            },
+            {
+                "Id": "6",
+                "Name": "Bodytext"
+            },
+            {
+                "Id": "7",
+                "Name": "Helplink"
+            },
+            {
+                "Id": "8",
+                "Name": "Tasklink"
+            },
+            {
+                "Id": "9",
+                "Name": "Grouptext"
+            },
+            {
+                "Id": "10",
+                "Name": "Contentlink"
+            },
+            {
+                "Id": "11",
+                "Name": "Largecommandarea"
+            },
+            {
+                "Id": "12",
+                "Name": "Smallcommandarea"
+            },
+            {
+                "Id": "13",
+                "Name": "Button"
+            }
+        ],
+        "Creddialog": [
+            {
+                "Id": "1",
+                "Name": "Maintext"
+            },
+            {
+                "Id": "2",
+                "Name": "Userlist"
+            },
+            {
+                "Id": "3",
+                "Name": "Scrollviewer"
+            }
+        ],
+        "Creddialogstyle": [
+            {
+                "Id": "1",
+                "Name": "Maintext"
+            },
+            {
+                "Id": "2",
+                "Name": "Userlist"
+            },
+            {
+                "Id": "3",
+                "Name": "Scrollviewer"
+            }
+        ],
+        "Datepicker": [
+            {
+                "Id": "1",
+                "Name": "Dateborder",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Focused",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Showcalendarbuttonright",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Showcalendarbuttonleft",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Shownonecheckbox",
+                "States": {
+                    "1": "Uncheckednormal",
+                    "10": "Mixedhot",
+                    "11": "Mixedpressed",
+                    "12": "Mixeddisabled",
+                    "2": "Uncheckedhot",
+                    "3": "Uncheckedpressed",
+                    "4": "Uncheckeddisabled",
+                    "5": "Checkednormal",
+                    "6": "Checkedhot",
+                    "7": "Checkedpressed",
+                    "8": "Checkeddisabled",
+                    "9": "Mixednormal"
+                }
+            }
+        ],
+        "Datepickerstyle": [
+            {
+                "Id": "1",
+                "Name": "Dateborder"
+            },
+            {
+                "Id": "2",
+                "Name": "Showcalendarbuttonright"
+            },
+            {
+                "Id": "3",
+                "Name": "Showcalendarbuttonleft"
+            },
+            {
+                "Id": "4",
+                "Name": "Shownonecheckbox"
+            }
+        ],
+        "Dragdrop": [
+            {
+                "Id": "1",
+                "Name": "Copy",
+                "States": {
+                    "1": "Prefix",
+                    "2": "Suffix"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Move",
+                "States": {
+                    "1": "Prefix",
+                    "2": "Suffix"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Createvirtualfolder",
+                "States": {
+                    "1": "Prefix",
+                    "2": "Suffix"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Updatemetadata",
+                "States": {
+                    "1": "Prefix",
+                    "2": "Suffix"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Createlink",
+                "States": {
+                    "1": "Prefix",
+                    "2": "Suffix"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Warning",
+                "States": {
+                    "1": "Prefix",
+                    "2": "Suffix"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "None",
+                "States": {
+                    "1": "Prefix",
+                    "2": "Suffix"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Imagebg"
+            },
+            {
+                "Id": "9",
+                "Name": "Textbg"
+            }
+        ],
+        "Dragdropstyle": [
+            {
+                "Id": "1",
+                "Name": "Copy"
+            },
+            {
+                "Id": "2",
+                "Name": "Move"
+            },
+            {
+                "Id": "3",
+                "Name": "Createvirtualfolder"
+            },
+            {
+                "Id": "4",
+                "Name": "Updatemetadata"
+            },
+            {
+                "Id": "5",
+                "Name": "Createlink"
+            },
+            {
+                "Id": "6",
+                "Name": "Warning"
+            },
+            {
+                "Id": "7",
+                "Name": "None"
+            },
+            {
+                "Id": "8",
+                "Name": "Imagebg"
+            },
+            {
+                "Id": "9",
+                "Name": "Textbg"
+            }
+        ],
+        "Dwmwindow": [
+            {
+                "Id": "1",
+                "Name": "Bottomframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Bottomshadow",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Buttonactivecaption",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Buttoninactivecaption",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Buttonactivecaptionend",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Buttoninactivecaptionend",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Buttonactiveclose",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Buttoninactiveclose",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Buttonactiveclosealone",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "10",
+                "Name": "Buttoninactiveclosealone",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "11",
+                "Name": "Buttoncloseglow"
+            },
+            {
+                "Id": "12",
+                "Name": "Buttoncloseglyph",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "13",
+                "Name": "Buttonglow"
+            },
+            {
+                "Id": "14",
+                "Name": "Buttonhelpglyph",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "15",
+                "Name": "Buttonmaxglyph",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "16",
+                "Name": "Buttonminglyph",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "17",
+                "Name": "Buttonrestoreglyph",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "18",
+                "Name": "Leftframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "19",
+                "Name": "Lefthighlightcorner",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "20",
+                "Name": "Leftshadow"
+            },
+            {
+                "Id": "21",
+                "Name": "Maxbottomframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "22",
+                "Name": "Maxleftframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "23",
+                "Name": "Maxlefthighlightcorner",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "24",
+                "Name": "Maxrightframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "25",
+                "Name": "Maxrighthighlightcorner",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "26",
+                "Name": "Maxsidehighlight",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "27",
+                "Name": "Maxtopframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "28",
+                "Name": "Reflectionmap",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "29",
+                "Name": "Rightframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "30",
+                "Name": "Righthighlightcorner",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "31",
+                "Name": "Rightshadow",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "32",
+                "Name": "Sideframe"
+            },
+            {
+                "Id": "33",
+                "Name": "Sidehighlight",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "34",
+                "Name": "Textglow",
+                "States": {
+                    "1": "Normal"
+                }
+            },
+            {
+                "Id": "35",
+                "Name": "Topframe",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "36",
+                "Name": "Topshadow"
+            }
+        ],
+        "Edit": [
+            {
+                "Id": "1",
+                "Name": "Edittext",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused",
+                    "6": "Readonly",
+                    "7": "Assist",
+                    "8": "Cuebanner"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Caret"
+            },
+            {
+                "Id": "3",
+                "Name": "Background",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Disabled",
+                    "4": "Focused",
+                    "5": "Readonly",
+                    "6": "Assist"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Password"
+            },
+            {
+                "Id": "5",
+                "Name": "Backgroundwithborder",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Disabled",
+                    "4": "Focused",
+                    "5": "Readonly",
+                    "6": "Assist"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Editborder_noscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Focused",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Editborder_hscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Focused",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Editborder_vscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Focused",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Editborder_hvscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Focused",
+                    "4": "Disabled"
+                }
+            }
+        ],
+        "Editstyle": [
+            {
+                "Id": "1",
+                "Name": "Edittext"
+            },
+            {
+                "Id": "2",
+                "Name": "Caret"
+            },
+            {
+                "Id": "3",
+                "Name": "Background"
+            },
+            {
+                "Id": "4",
+                "Name": "Password"
+            },
+            {
+                "Id": "5",
+                "Name": "Backgroundwithborder"
+            },
+            {
+                "Id": "6",
+                "Name": "Editborder_noscroll"
+            },
+            {
+                "Id": "7",
+                "Name": "Editborder_hscroll"
+            },
+            {
+                "Id": "8",
+                "Name": "Editborder_vscroll"
+            },
+            {
+                "Id": "9",
+                "Name": "Editborder_hvscroll"
+            }
+        ],
+        "Emptymarkup": [
+            {
+                "Id": "1",
+                "Name": "Markuptext",
+                "States": {
+                    "1": "Normaltext",
+                    "2": "Linktext"
+                }
+            }
+        ],
+        "Explorerbar": [
+            {
+                "Id": "1",
+                "Name": "Headerbackground"
+            },
+            {
+                "Id": "2",
+                "Name": "Headerclose",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Headerpin",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Selectednormal",
+                    "5": "Selectedhot",
+                    "6": "Selectedpressed"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Iebarmenu",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Normalgroupbackground"
+            },
+            {
+                "Id": "6",
+                "Name": "Normalgroupcollapse",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Normalgroupexpand",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Normalgrouphead"
+            },
+            {
+                "Id": "9",
+                "Name": "Specialgroupbackground"
+            },
+            {
+                "Id": "10",
+                "Name": "Specialgroupcollapse",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "11",
+                "Name": "Specialgroupexpand",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "12",
+                "Name": "Specialgrouphead"
+            }
+        ],
+        "Explorerbarstyle": [
+            {
+                "Id": "1",
+                "Name": "Headerbackground"
+            },
+            {
+                "Id": "2",
+                "Name": "Headerclose"
+            },
+            {
+                "Id": "3",
+                "Name": "Headerpin"
+            },
+            {
+                "Id": "4",
+                "Name": "Iebarmenu"
+            },
+            {
+                "Id": "5",
+                "Name": "Normalgroupbackground"
+            },
+            {
+                "Id": "6",
+                "Name": "Normalgroupcollapse"
+            },
+            {
+                "Id": "7",
+                "Name": "Normalgroupexpand"
+            },
+            {
+                "Id": "8",
+                "Name": "Normalgrouphead"
+            },
+            {
+                "Id": "9",
+                "Name": "Specialgroupbackground"
+            },
+            {
+                "Id": "10",
+                "Name": "Specialgroupcollapse"
+            },
+            {
+                "Id": "11",
+                "Name": "Specialgroupexpand"
+            },
+            {
+                "Id": "12",
+                "Name": "Specialgrouphead"
+            }
+        ],
+        "Flyout": [
+            {
+                "Id": "1",
+                "Name": "Header"
+            },
+            {
+                "Id": "2",
+                "Name": "Body",
+                "States": {
+                    "1": "Normal",
+                    "2": "Emphasized"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Label",
+                "States": {
+                    "1": "Normal",
+                    "2": "Selected",
+                    "3": "Emphasized",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Link",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hover"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Divider"
+            },
+            {
+                "Id": "6",
+                "Name": "Window"
+            },
+            {
+                "Id": "7",
+                "Name": "Linkarea",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hover"
+                }
+            }
+        ],
+        "Flyoutstyle": [
+            {
+                "Id": "1",
+                "Name": "Header"
+            },
+            {
+                "Id": "2",
+                "Name": "Body"
+            },
+            {
+                "Id": "3",
+                "Name": "Label"
+            },
+            {
+                "Id": "4",
+                "Name": "Link"
+            },
+            {
+                "Id": "5",
+                "Name": "Divider"
+            },
+            {
+                "Id": "6",
+                "Name": "Window"
+            },
+            {
+                "Id": "7",
+                "Name": "Linkarea"
+            }
+        ],
+        "Header": [
+            {
+                "Id": "1",
+                "Name": "Headeritem",
+                "States": {
+                    "1": "Normal",
+                    "10": "Iconsortednormal",
+                    "11": "Iconsortedhot",
+                    "12": "Iconsortedpressed",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Sortednormal",
+                    "5": "Sortedhot",
+                    "6": "Sortedpressed",
+                    "7": "Iconnormal",
+                    "8": "Iconhot",
+                    "9": "Iconpressed"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Headeritemleft",
+                "States": {
+                    "1": "Normal",
+                    "10": "Iconsortednormal",
+                    "11": "Iconsortedhot",
+                    "12": "Iconsortedpressed",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Sortednormal",
+                    "5": "Sortedhot",
+                    "6": "Sortedpressed",
+                    "7": "Iconnormal",
+                    "8": "Iconhot",
+                    "9": "Iconpressed"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Headeritemright",
+                "States": {
+                    "1": "Normal",
+                    "10": "Iconsortednormal",
+                    "11": "Iconsortedhot",
+                    "12": "Iconsortedpressed",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Sortednormal",
+                    "5": "Sortedhot",
+                    "6": "Sortedpressed",
+                    "7": "Iconnormal",
+                    "8": "Iconhot",
+                    "9": "Iconpressed"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Headersortarrow",
+                "States": {
+                    "1": "Sortedup",
+                    "2": "Sorteddown"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Headerdropdown",
+                "States": {
+                    "1": "Normal",
+                    "2": "Softhot",
+                    "3": "Hot",
+                    "4": "Filterednormal",
+                    "5": "Filteredsofthot",
+                    "6": "Filteredhot"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Headeroverflow",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot"
+                }
+            }
+        ],
+        "Headerstyle": [
+            {
+                "Id": "1",
+                "Name": "Headeritem"
+            },
+            {
+                "Id": "2",
+                "Name": "Headeritemleft"
+            },
+            {
+                "Id": "3",
+                "Name": "Headeritemright"
+            },
+            {
+                "Id": "4",
+                "Name": "Headersortarrow"
+            },
+            {
+                "Id": "5",
+                "Name": "Headerdropdown"
+            },
+            {
+                "Id": "6",
+                "Name": "Headeroverflow"
+            }
+        ],
+        "Infobar": [
+            {
+                "Id": "0",
+                "Name": "Default",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Keyfocused"
+                }
+            },
+            {
+                "Id": "1",
+                "Name": "Barbackground"
+            },
+            {
+                "Id": "2",
+                "Name": "Closebutton"
+            }
+        ],
+        "Link": [
+            {
+                "Id": "1",
+                "Name": "Hyperlink",
+                "States": {
+                    "1": "Normaltext",
+                    "2": "Linktext"
+                }
+            }
+        ],
+        "Listbox": [
+            {
+                "Id": "1",
+                "Name": "Border_hscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Focused",
+                    "3": "Hot",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Border_hvscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Focused",
+                    "3": "Hot",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Border_noscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Focused",
+                    "3": "Hot",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Border_vscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Focused",
+                    "3": "Hot",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Item",
+                "States": {
+                    "1": "Hot",
+                    "2": "Hotselected",
+                    "3": "Selected",
+                    "4": "Selectednotfocus"
+                }
+            }
+        ],
+        "Listboxstyle": [
+            {
+                "Id": "1",
+                "Name": "Border_hscroll"
+            },
+            {
+                "Id": "2",
+                "Name": "Border_hvscroll"
+            },
+            {
+                "Id": "3",
+                "Name": "Border_noscroll"
+            },
+            {
+                "Id": "4",
+                "Name": "Border_vscroll"
+            },
+            {
+                "Id": "5",
+                "Name": "Item"
+            }
+        ],
+        "Listview": [
+            {
+                "Id": "1",
+                "Name": "Listitem",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Selectednotfocus",
+                    "6": "Hotselected"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Listgroup"
+            },
+            {
+                "Id": "3",
+                "Name": "Listdetail"
+            },
+            {
+                "Id": "4",
+                "Name": "Listsorteddetail"
+            },
+            {
+                "Id": "5",
+                "Name": "Emptytext"
+            },
+            {
+                "Id": "6",
+                "Name": "Groupheader",
+                "States": {
+                    "1": "Open",
+                    "10": "Closehot",
+                    "11": "Closeselected",
+                    "12": "Closeselectedhot",
+                    "13": "Closeselectednotfocused",
+                    "14": "Closeselectednotfocusedhot",
+                    "15": "Closemixedselection",
+                    "16": "Closemixedselectionhot",
+                    "2": "Openhot",
+                    "3": "Openselected",
+                    "4": "Openselectedhot",
+                    "5": "Openselectednotfocused",
+                    "6": "Openselectednotfocusedhot",
+                    "7": "Openmixedselection",
+                    "8": "Openmixedselectionhot",
+                    "9": "Close"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Groupheaderline",
+                "States": {
+                    "1": "Open",
+                    "10": "Closehot",
+                    "11": "Closeselected",
+                    "12": "Closeselectedhot",
+                    "13": "Closeselectednotfocused",
+                    "14": "Closeselectednotfocusedhot",
+                    "15": "Closemixedselection",
+                    "16": "Closemixedselectionhot",
+                    "2": "Openhot",
+                    "3": "Openselected",
+                    "4": "Openselectedhot",
+                    "5": "Openselectednotfocused",
+                    "6": "Openselectednotfocusedhot",
+                    "7": "Openmixedselection",
+                    "8": "Openmixedselectionhot",
+                    "9": "Close"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Expandbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hover",
+                    "3": "Pushed"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Collapsebutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hover",
+                    "3": "Pushed"
+                }
+            },
+            {
+                "Id": "10",
+                "Name": "Columndetail",
+                "States": {
+                    "1": "Normal"
+                }
+            }
+        ],
+        "Listviewstyle": [
+            {
+                "Id": "1",
+                "Name": "Listitem"
+            },
+            {
+                "Id": "2",
+                "Name": "Listgroup"
+            },
+            {
+                "Id": "3",
+                "Name": "Listdetail"
+            },
+            {
+                "Id": "4",
+                "Name": "Listsorteddetail"
+            },
+            {
+                "Id": "5",
+                "Name": "Emptytext"
+            },
+            {
+                "Id": "6",
+                "Name": "Groupheader"
+            },
+            {
+                "Id": "7",
+                "Name": "Groupheaderline"
+            },
+            {
+                "Id": "8",
+                "Name": "Expandbutton"
+            },
+            {
+                "Id": "9",
+                "Name": "Collapsebutton"
+            },
+            {
+                "Id": "10",
+                "Name": "Columndetail"
+            }
+        ],
+        "Menu": [
+            {
+                "Id": "1",
+                "Name": "Menuitem_tmschema"
+            },
+            {
+                "Id": "2",
+                "Name": "Menudropdown_tmschema"
+            },
+            {
+                "Id": "3",
+                "Name": "Menubaritem_tmschema",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled",
+                    "5": "Disabledhot",
+                    "6": "Disabledpushed"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Menubardropdown_tmschema"
+            },
+            {
+                "Id": "5",
+                "Name": "Chevron_tmschema"
+            },
+            {
+                "Id": "6",
+                "Name": "Separator_tmschema"
+            },
+            {
+                "Id": "7",
+                "Name": "Barbackground",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Baritem",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled",
+                    "5": "Disabledhot",
+                    "6": "Disabledpushed"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Popupbackground"
+            },
+            {
+                "Id": "10",
+                "Name": "Popupborders"
+            },
+            {
+                "Id": "11",
+                "Name": "Popupcheck",
+                "States": {
+                    "1": "Checkmarknormal",
+                    "2": "Checkmarkdisabled",
+                    "3": "Bulletnormal",
+                    "4": "Bulletdisabled"
+                }
+            },
+            {
+                "Id": "12",
+                "Name": "Popupcheckbackground",
+                "States": {
+                    "1": "Disabled",
+                    "2": "Normal",
+                    "3": "Bitmap",
+                    "4": "Bulletdisabled"
+                }
+            },
+            {
+                "Id": "13",
+                "Name": "Popupgutter"
+            },
+            {
+                "Id": "14",
+                "Name": "Popupitem",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Disabled",
+                    "4": "Disabledhot"
+                }
+            },
+            {
+                "Id": "15",
+                "Name": "Popupseparator"
+            },
+            {
+                "Id": "16",
+                "Name": "Popupsubmenu",
+                "States": {
+                    "1": "Normal",
+                    "2": "Disabled"
+                }
+            },
+            {
+                "Id": "17",
+                "Name": "Systemclose",
+                "States": {
+                    "1": "Normal",
+                    "2": "Disabled"
+                }
+            },
+            {
+                "Id": "18",
+                "Name": "Systemmaximize",
+                "States": {
+                    "1": "Normal",
+                    "2": "Disabled"
+                }
+            },
+            {
+                "Id": "19",
+                "Name": "Systemminimize",
+                "States": {
+                    "1": "Normal",
+                    "2": "Disabled"
+                }
+            },
+            {
+                "Id": "20",
+                "Name": "Systemrestore",
+                "States": {
+                    "1": "Normal",
+                    "2": "Disabled"
+                }
+            }
+        ],
+        "Menuband": [
+            {
+                "Id": "0",
+                "Name": "Default",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled",
+                    "5": "Checked",
+                    "6": "Hotchecked"
+                }
+            },
+            {
+                "Id": "1",
+                "Name": "Newappbutton"
+            },
+            {
+                "Id": "2",
+                "Name": "Seperator"
+            }
+        ],
+        "Menustyle": [
+            {
+                "Id": "1",
+                "Name": "Menuitem_tmschema"
+            },
+            {
+                "Id": "2",
+                "Name": "Menudropdown_tmschema"
+            },
+            {
+                "Id": "3",
+                "Name": "Menubaritem_tmschema"
+            },
+            {
+                "Id": "4",
+                "Name": "Menubardropdown_tmschema"
+            },
+            {
+                "Id": "5",
+                "Name": "Chevron_tmschema"
+            },
+            {
+                "Id": "6",
+                "Name": "Separator_tmschema"
+            },
+            {
+                "Id": "7",
+                "Name": "Barbackground"
+            },
+            {
+                "Id": "8",
+                "Name": "Baritem"
+            },
+            {
+                "Id": "9",
+                "Name": "Popupbackground"
+            },
+            {
+                "Id": "10",
+                "Name": "Popupborders"
+            },
+            {
+                "Id": "11",
+                "Name": "Popupcheck"
+            },
+            {
+                "Id": "12",
+                "Name": "Popupcheckbackground"
+            },
+            {
+                "Id": "13",
+                "Name": "Popupgutter"
+            },
+            {
+                "Id": "14",
+                "Name": "Popupitem"
+            },
+            {
+                "Id": "15",
+                "Name": "Popupseparator"
+            },
+            {
+                "Id": "16",
+                "Name": "Popupsubmenu"
+            },
+            {
+                "Id": "17",
+                "Name": "Systemclose"
+            },
+            {
+                "Id": "18",
+                "Name": "Systemmaximize"
+            },
+            {
+                "Id": "19",
+                "Name": "Systemminimize"
+            },
+            {
+                "Id": "20",
+                "Name": "Systemrestore"
+            }
+        ],
+        "Monthcal": [
+            {
+                "Id": "1",
+                "Name": "Background"
+            },
+            {
+                "Id": "2",
+                "Name": "Borders"
+            },
+            {
+                "Id": "3",
+                "Name": "Gridbackground"
+            },
+            {
+                "Id": "4",
+                "Name": "Colheadersplitter"
+            },
+            {
+                "Id": "5",
+                "Name": "Gridcellbackground",
+                "States": {
+                    "1": "Hot",
+                    "2": "Hasstate",
+                    "3": "Hasstatehot",
+                    "4": "Today",
+                    "5": "Todaydisabled",
+                    "6": "Todaydisabled"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Gridcell",
+                "States": {
+                    "1": "Hot",
+                    "2": "Hasstate",
+                    "3": "Hasstatehot",
+                    "4": "Today",
+                    "5": "Todaydisabled"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Gridcellupper",
+                "States": {
+                    "1": "Hot",
+                    "2": "Hasstate",
+                    "3": "Hasstatehot",
+                    "4": "Today",
+                    "5": "Todaydisabled"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Trailinggridcell",
+                "States": {
+                    "1": "Hot",
+                    "2": "Hasstate",
+                    "3": "Hasstatehot",
+                    "4": "Today",
+                    "5": "Todaydisabled"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Trailinggridcellupper",
+                "States": {
+                    "1": "Hot",
+                    "2": "Hasstate",
+                    "3": "Hasstatehot",
+                    "4": "Today",
+                    "5": "Todaydisabled"
+                }
+            },
+            {
+                "Id": "10",
+                "Name": "Navnext",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "11",
+                "Name": "Navprev",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            }
+        ],
+        "Navdropdowncontrol": [
+            {
+                "Id": "1",
+                "Name": "Navdropdownbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected"
+                }
+            }
+        ],
+        "Page": [
+            {
+                "Id": "1",
+                "Name": "Up"
+            },
+            {
+                "Id": "2",
+                "Name": "Down"
+            },
+            {
+                "Id": "3",
+                "Name": "Uphorz"
+            },
+            {
+                "Id": "4",
+                "Name": "Downhorz"
+            }
+        ],
+        "Previewpane": [
+            {
+                "Id": "1",
+                "Name": "Previewbackground",
+                "States": {
+                    "1": "Horizontal",
+                    "2": "Vertical"
+                }
+            }
+        ],
+        "Progress": [
+            {
+                "Id": "1",
+                "Name": "Bar",
+                "States": {
+                    "1": "Normal",
+                    "2": "Partial"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Barvert",
+                "States": {
+                    "1": "Normal",
+                    "2": "Partial"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Chunk"
+            },
+            {
+                "Id": "4",
+                "Name": "Chunkvert"
+            },
+            {
+                "Id": "5",
+                "Name": "Fill",
+                "States": {
+                    "1": "Normal",
+                    "2": "Error",
+                    "3": "Paused",
+                    "4": "Partial"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Fillvert",
+                "States": {
+                    "1": "Normal",
+                    "2": "Error",
+                    "3": "Paused",
+                    "4": "Partial"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Pulseoverlay"
+            },
+            {
+                "Id": "8",
+                "Name": "Moveoverlay"
+            },
+            {
+                "Id": "9",
+                "Name": "Pulseoverlayvert"
+            },
+            {
+                "Id": "10",
+                "Name": "Moveoverlayvert"
+            }
+        ],
+        "Progressstyle": [
+            {
+                "Id": "1",
+                "Name": "Bar"
+            },
+            {
+                "Id": "2",
+                "Name": "Barvert"
+            },
+            {
+                "Id": "3",
+                "Name": "Chunk"
+            },
+            {
+                "Id": "4",
+                "Name": "Chunkvert"
+            },
+            {
+                "Id": "5",
+                "Name": "Fill"
+            },
+            {
+                "Id": "6",
+                "Name": "Fillvert"
+            },
+            {
+                "Id": "7",
+                "Name": "Pulseoverlay"
+            },
+            {
+                "Id": "8",
+                "Name": "Moveoverlay"
+            },
+            {
+                "Id": "9",
+                "Name": "Pulseoverlayvert"
+            },
+            {
+                "Id": "10",
+                "Name": "Moveoverlayvert"
+            }
+        ],
+        "Querybuilder": [
+            {
+                "Id": "1",
+                "Name": "Menubutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Conditiongroupborder",
+                "States": {
+                    "1": "Normal"
+                }
+            }
+        ],
+        "Rebar": [
+            {
+                "Id": "1",
+                "Name": "Gripper",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Grippervert",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Band"
+            },
+            {
+                "Id": "4",
+                "Name": "Chevron",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Chevronvert",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Background"
+            },
+            {
+                "Id": "7",
+                "Name": "Splitter",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Splittervert",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            }
+        ],
+        "Rebarstyle": [
+            {
+                "Id": "1",
+                "Name": "Gripper"
+            },
+            {
+                "Id": "2",
+                "Name": "Grippervert"
+            },
+            {
+                "Id": "3",
+                "Name": "Band"
+            },
+            {
+                "Id": "4",
+                "Name": "Chevron"
+            },
+            {
+                "Id": "5",
+                "Name": "Chevronvert"
+            },
+            {
+                "Id": "6",
+                "Name": "Background"
+            },
+            {
+                "Id": "7",
+                "Name": "Splitter"
+            },
+            {
+                "Id": "8",
+                "Name": "Splittervert"
+            }
+        ],
+        "Scopepicker": [
+            {
+                "Id": "0",
+                "Name": "Default",
+                "States": {
+                    "1": "Implicit_normal",
+                    "2": "Implicit_hot",
+                    "3": "Implicit_pressed",
+                    "4": "Exclude_normal",
+                    "5": "Exclude_hot",
+                    "6": "Exclude_pressed",
+                    "7": "Blank"
+                }
+            },
+            {
+                "Id": "1",
+                "Name": "Checkbox"
+            }
+        ],
+        "Scrollbar": [
+            {
+                "Id": "1",
+                "Name": "Arrowbtn",
+                "States": {
+                    "1": "Upnormal",
+                    "10": "Lefthot",
+                    "11": "Leftpressed",
+                    "12": "Leftdisabled",
+                    "13": "Rightnormal",
+                    "14": "Righthot",
+                    "15": "Rightpressed",
+                    "16": "Rightdisabled",
+                    "17": "Uphover",
+                    "18": "Downhover",
+                    "19": "Lefthover",
+                    "2": "Uphot",
+                    "20": "Righthover",
+                    "3": "Uppressed",
+                    "4": "Updisabled",
+                    "5": "Downnormal",
+                    "6": "Downhot",
+                    "7": "Downpressed",
+                    "8": "Downdisabled",
+                    "9": "Leftnormal"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Thumbbtnhorz"
+            },
+            {
+                "Id": "3",
+                "Name": "Thumbbtnvert"
+            },
+            {
+                "Id": "4",
+                "Name": "Lowertrackhorz"
+            },
+            {
+                "Id": "5",
+                "Name": "Uppertrackhorz"
+            },
+            {
+                "Id": "6",
+                "Name": "Lowertrackvert"
+            },
+            {
+                "Id": "7",
+                "Name": "Uppertrackvert"
+            },
+            {
+                "Id": "8",
+                "Name": "Gripperhorz"
+            },
+            {
+                "Id": "9",
+                "Name": "Grippervert"
+            },
+            {
+                "Id": "10",
+                "Name": "Sizebox",
+                "States": {
+                    "1": "Rightalign",
+                    "2": "Leftalign"
+                }
+            }
+        ],
+        "Scrollbarstyle": [
+            {
+                "Id": "1",
+                "Name": "Arrowbtn"
+            },
+            {
+                "Id": "2",
+                "Name": "Thumbbtnhorz"
+            },
+            {
+                "Id": "3",
+                "Name": "Thumbbtnvert"
+            },
+            {
+                "Id": "4",
+                "Name": "Lowertrackhorz"
+            },
+            {
+                "Id": "5",
+                "Name": "Uppertrackhorz"
+            },
+            {
+                "Id": "6",
+                "Name": "Lowertrackvert"
+            },
+            {
+                "Id": "7",
+                "Name": "Uppertrackvert"
+            },
+            {
+                "Id": "8",
+                "Name": "Gripperhorz"
+            },
+            {
+                "Id": "9",
+                "Name": "Grippervert"
+            },
+            {
+                "Id": "10",
+                "Name": "Sizebox"
+            }
+        ],
+        "Searchbox": [
+            {
+                "Id": "1",
+                "Name": "Sbbackground"
+            }
+        ],
+        "Spin": [
+            {
+                "Id": "1",
+                "Name": "Up",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Down",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Uphorz",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Downhorz",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            }
+        ],
+        "Spinstyle": [
+            {
+                "Id": "1",
+                "Name": "Up"
+            },
+            {
+                "Id": "2",
+                "Name": "Down"
+            },
+            {
+                "Id": "3",
+                "Name": "Uphorz"
+            },
+            {
+                "Id": "4",
+                "Name": "Downhorz"
+            }
+        ],
+        "Startpanel": [
+            {
+                "Id": "1",
+                "Name": "Userpane"
+            },
+            {
+                "Id": "2",
+                "Name": "Moreprograms"
+            },
+            {
+                "Id": "3",
+                "Name": "Moreprogramsarrow",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Proglist"
+            },
+            {
+                "Id": "5",
+                "Name": "Proglistseparator"
+            },
+            {
+                "Id": "6",
+                "Name": "Placeslist"
+            },
+            {
+                "Id": "7",
+                "Name": "Placeslistseparator"
+            },
+            {
+                "Id": "8",
+                "Name": "Logoff"
+            },
+            {
+                "Id": "9",
+                "Name": "Logoffbuttons",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "10",
+                "Name": "Userpicture"
+            },
+            {
+                "Id": "11",
+                "Name": "Preview"
+            },
+            {
+                "Id": "12",
+                "Name": "Moreprogramstab",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "13",
+                "Name": "Nschost"
+            },
+            {
+                "Id": "14",
+                "Name": "Softwareexplorer",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "15",
+                "Name": "Openbox",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "16",
+                "Name": "Searchview"
+            },
+            {
+                "Id": "17",
+                "Name": "Moreprogramsarrowback",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "18",
+                "Name": "Topmatch"
+            },
+            {
+                "Id": "19",
+                "Name": "Logoffsplitbuttondropdown"
+            }
+        ],
+        "Static": [
+            {
+                "Id": "1",
+                "Name": "Text"
+            }
+        ],
+        "Status": [
+            {
+                "Id": "1",
+                "Name": "Pane"
+            },
+            {
+                "Id": "2",
+                "Name": "Gripperpane"
+            },
+            {
+                "Id": "3",
+                "Name": "Gripper"
+            }
+        ],
+        "Statusstyle": [
+            {
+                "Id": "1",
+                "Name": "Pane"
+            },
+            {
+                "Id": "2",
+                "Name": "Gripperpane"
+            },
+            {
+                "Id": "3",
+                "Name": "Gripper"
+            }
+        ],
+        "Tab": [
+            {
+                "Id": "1",
+                "Name": "Tabitem",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Tabitemleftedge",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Tabitemrightedge",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Tabitembothedge",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Toptabitem",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Toptabitemleftedge",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Toptabitemrightedge",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Toptabitembothedge",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Focused"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Pane"
+            },
+            {
+                "Id": "10",
+                "Name": "Body"
+            },
+            {
+                "Id": "11",
+                "Name": "Aerowizardbody"
+            }
+        ],
+        "Tabstyle": [
+            {
+                "Id": "1",
+                "Name": "Tabitem"
+            },
+            {
+                "Id": "2",
+                "Name": "Tabitemleftedge"
+            },
+            {
+                "Id": "3",
+                "Name": "Tabitemrightedge"
+            },
+            {
+                "Id": "4",
+                "Name": "Tabitembothedge"
+            },
+            {
+                "Id": "5",
+                "Name": "Toptabitem"
+            },
+            {
+                "Id": "6",
+                "Name": "Toptabitemleftedge"
+            },
+            {
+                "Id": "7",
+                "Name": "Toptabitemrightedge"
+            },
+            {
+                "Id": "8",
+                "Name": "Toptabitembothedge"
+            },
+            {
+                "Id": "9",
+                "Name": "Pane"
+            },
+            {
+                "Id": "10",
+                "Name": "Body"
+            },
+            {
+                "Id": "11",
+                "Name": "Aerowizardbody"
+            }
+        ],
+        "Taskband": [
+            {
+                "Id": "1",
+                "Name": "Groupcount"
+            },
+            {
+                "Id": "2",
+                "Name": "Flashbutton"
+            },
+            {
+                "Id": "3",
+                "Name": "Flashbuttongroupmenu"
+            }
+        ],
+        "Taskbar": [
+            {
+                "Id": "1",
+                "Name": "Backgroundbottom"
+            },
+            {
+                "Id": "2",
+                "Name": "Backgroundright"
+            },
+            {
+                "Id": "3",
+                "Name": "Backgroundtop"
+            },
+            {
+                "Id": "4",
+                "Name": "Backgroundleft"
+            },
+            {
+                "Id": "5",
+                "Name": "Sizingbarbottom"
+            },
+            {
+                "Id": "6",
+                "Name": "Sizingbarright"
+            },
+            {
+                "Id": "7",
+                "Name": "Sizingbartop"
+            },
+            {
+                "Id": "8",
+                "Name": "Sizingbarleft"
+            }
+        ],
+        "Taskdialog": [
+            {
+                "Id": "1",
+                "Name": "Primarypanel"
+            },
+            {
+                "Id": "2",
+                "Name": "Maininstructionpane"
+            },
+            {
+                "Id": "3",
+                "Name": "Mainicon"
+            },
+            {
+                "Id": "4",
+                "Name": "Contentpane",
+                "States": {
+                    "1": "Standalone"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Contenticon"
+            },
+            {
+                "Id": "6",
+                "Name": "Expandedcontent"
+            },
+            {
+                "Id": "7",
+                "Name": "Commandlinkpane"
+            },
+            {
+                "Id": "8",
+                "Name": "Secondarypanel"
+            },
+            {
+                "Id": "9",
+                "Name": "Controlpane"
+            },
+            {
+                "Id": "10",
+                "Name": "Buttonsection"
+            },
+            {
+                "Id": "11",
+                "Name": "Buttonwrapper"
+            },
+            {
+                "Id": "12",
+                "Name": "Expandotext"
+            },
+            {
+                "Id": "13",
+                "Name": "Expandobutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hover",
+                    "3": "Pressed",
+                    "4": "Expandednormal",
+                    "5": "Expandedhover",
+                    "6": "Expandedpressed"
+                }
+            },
+            {
+                "Id": "14",
+                "Name": "Verificationbuttonwrapper"
+            },
+            {
+                "Id": "15",
+                "Name": "Verificationtext"
+            },
+            {
+                "Id": "16",
+                "Name": "Footnotepane"
+            },
+            {
+                "Id": "17",
+                "Name": "Footnotearea"
+            },
+            {
+                "Id": "18",
+                "Name": "Footnoteicon"
+            },
+            {
+                "Id": "19",
+                "Name": "Footnoteseparator"
+            },
+            {
+                "Id": "20",
+                "Name": "Expandedfooterarea"
+            },
+            {
+                "Id": "21",
+                "Name": "Progressbar"
+            },
+            {
+                "Id": "22",
+                "Name": "Imagealignment"
+            },
+            {
+                "Id": "23",
+                "Name": "Radiobuttonpane"
+            }
+        ],
+        "Taskdialogstyle": [
+            {
+                "Id": "1",
+                "Name": "Primarypanel"
+            },
+            {
+                "Id": "2",
+                "Name": "Maininstructionpane"
+            },
+            {
+                "Id": "3",
+                "Name": "Mainicon"
+            },
+            {
+                "Id": "4",
+                "Name": "Contentpane"
+            },
+            {
+                "Id": "5",
+                "Name": "Contenticon"
+            },
+            {
+                "Id": "6",
+                "Name": "Expandedcontent"
+            },
+            {
+                "Id": "7",
+                "Name": "Commandlinkpane"
+            },
+            {
+                "Id": "8",
+                "Name": "Secondarypanel"
+            },
+            {
+                "Id": "9",
+                "Name": "Controlpane"
+            },
+            {
+                "Id": "10",
+                "Name": "Buttonsection"
+            },
+            {
+                "Id": "11",
+                "Name": "Buttonwrapper"
+            },
+            {
+                "Id": "12",
+                "Name": "Expandotext"
+            },
+            {
+                "Id": "13",
+                "Name": "Expandobutton"
+            },
+            {
+                "Id": "14",
+                "Name": "Verificationbuttonwrapper"
+            },
+            {
+                "Id": "15",
+                "Name": "Verificationtext"
+            },
+            {
+                "Id": "16",
+                "Name": "Footnotepane"
+            },
+            {
+                "Id": "17",
+                "Name": "Footnotearea"
+            },
+            {
+                "Id": "18",
+                "Name": "Footnoteicon"
+            },
+            {
+                "Id": "19",
+                "Name": "Footnoteseparator"
+            },
+            {
+                "Id": "20",
+                "Name": "Expandedfooterarea"
+            },
+            {
+                "Id": "21",
+                "Name": "Progressbar"
+            },
+            {
+                "Id": "22",
+                "Name": "Imagealignment"
+            },
+            {
+                "Id": "23",
+                "Name": "Radiobuttonpane"
+            }
+        ],
+        "Textglow": [
+            {
+                "Id": "1",
+                "Name": "Background"
+            }
+        ],
+        "Textstyle": [
+            {
+                "Id": "1",
+                "Name": "Maininstruction"
+            },
+            {
+                "Id": "2",
+                "Name": "Instruction"
+            },
+            {
+                "Id": "3",
+                "Name": "Bodytitle"
+            },
+            {
+                "Id": "4",
+                "Name": "Bodytext"
+            },
+            {
+                "Id": "5",
+                "Name": "Secondarytext"
+            },
+            {
+                "Id": "6",
+                "Name": "Hyperlinktext",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Expanded"
+            },
+            {
+                "Id": "8",
+                "Name": "Label"
+            },
+            {
+                "Id": "9",
+                "Name": "Controllabel",
+                "States": {
+                    "1": "Normal",
+                    "2": "Disabled"
+                }
+            }
+        ],
+        "Toolbar": [
+            {
+                "Id": "1",
+                "Name": "Button"
+            },
+            {
+                "Id": "2",
+                "Name": "Dropdownbutton"
+            },
+            {
+                "Id": "3",
+                "Name": "Splitbutton"
+            },
+            {
+                "Id": "4",
+                "Name": "Splitbuttondropdown"
+            },
+            {
+                "Id": "5",
+                "Name": "Separator"
+            },
+            {
+                "Id": "6",
+                "Name": "Separatorvert"
+            }
+        ],
+        "Toolbarstyle": [
+            {
+                "Id": "1",
+                "Name": "Button"
+            },
+            {
+                "Id": "2",
+                "Name": "Dropdownbutton"
+            },
+            {
+                "Id": "3",
+                "Name": "Splitbutton"
+            },
+            {
+                "Id": "4",
+                "Name": "Splitbuttondropdown"
+            },
+            {
+                "Id": "5",
+                "Name": "Separator"
+            },
+            {
+                "Id": "6",
+                "Name": "Separatorvert"
+            }
+        ],
+        "Tooltip": [
+            {
+                "Id": "1",
+                "Name": "Standard",
+                "States": {
+                    "1": "Normal",
+                    "2": "Link"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Standardtitle",
+                "States": {
+                    "1": "Normal",
+                    "2": "Link"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Balloon",
+                "States": {
+                    "1": "Normal",
+                    "2": "Link"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Balloontitle",
+                "States": {
+                    "1": "Normal",
+                    "2": "Link"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Close",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Balloonstem",
+                "States": {
+                    "1": "Pointingupleftwall",
+                    "2": "Pointingupcentered",
+                    "3": "Pointinguprightwall",
+                    "4": "Pointingdownrightwall",
+                    "5": "Pointingdowncentered",
+                    "6": "Pointingdownleftwall"
+                }
+            }
+        ],
+        "Tooltipstyle": [
+            {
+                "Id": "1",
+                "Name": "Standard"
+            },
+            {
+                "Id": "2",
+                "Name": "Standardtitle"
+            },
+            {
+                "Id": "3",
+                "Name": "Balloon"
+            },
+            {
+                "Id": "4",
+                "Name": "Balloontitle"
+            },
+            {
+                "Id": "5",
+                "Name": "Close"
+            },
+            {
+                "Id": "6",
+                "Name": "Balloonstem"
+            }
+        ],
+        "Trackbar": [
+            {
+                "Id": "1",
+                "Name": "Track",
+                "States": {
+                    "1": "Normal"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Trackvert",
+                "States": {
+                    "1": "Normal"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Thumb",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Focused",
+                    "5": "Disabled"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Thumbbottom",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Focused",
+                    "5": "Disabled"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Thumbtop",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Focused",
+                    "5": "Disabled"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Thumbvert",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Focused",
+                    "5": "Disabled"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Thumbleft",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Focused",
+                    "5": "Disabled"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Thumbright",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pressed",
+                    "4": "Focused",
+                    "5": "Disabled"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Tics",
+                "States": {
+                    "1": "Normal"
+                }
+            },
+            {
+                "Id": "10",
+                "Name": "Ticsvert",
+                "States": {
+                    "1": "Normal"
+                }
+            }
+        ],
+        "Trackbarstyle": [
+            {
+                "Id": "1",
+                "Name": "Track"
+            },
+            {
+                "Id": "2",
+                "Name": "Trackvert"
+            },
+            {
+                "Id": "3",
+                "Name": "Thumb"
+            },
+            {
+                "Id": "4",
+                "Name": "Thumbbottom"
+            },
+            {
+                "Id": "5",
+                "Name": "Thumbtop"
+            },
+            {
+                "Id": "6",
+                "Name": "Thumbvert"
+            },
+            {
+                "Id": "7",
+                "Name": "Thumbleft"
+            },
+            {
+                "Id": "8",
+                "Name": "Thumbright"
+            },
+            {
+                "Id": "9",
+                "Name": "Tics"
+            },
+            {
+                "Id": "10",
+                "Name": "Ticsvert"
+            }
+        ],
+        "Travelband": [
+            {
+                "Id": "1",
+                "Name": "Travelbackgrounds",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Disabled",
+                    "4": "Pressed"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Travelbuttons",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Disabled",
+                    "4": "Pressed"
+                }
+            }
+        ],
+        "Traynotify": [
+            {
+                "Id": "1",
+                "Name": "Background"
+            },
+            {
+                "Id": "2",
+                "Name": "Animbackground"
+            }
+        ],
+        "Treeview": [
+            {
+                "Id": "1",
+                "Name": "Treeitem",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Selected",
+                    "4": "Disabled",
+                    "5": "Selectednotfocus",
+                    "6": "Hotselected"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Glyph",
+                "States": {
+                    "1": "Closed",
+                    "2": "Opened",
+                    "3": "Hotclosed",
+                    "4": "Hotopened"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Branch"
+            }
+        ],
+        "Treeviewstyle": [
+            {
+                "Id": "1",
+                "Name": "Treeitem"
+            },
+            {
+                "Id": "2",
+                "Name": "Glyph"
+            },
+            {
+                "Id": "3",
+                "Name": "Branch"
+            }
+        ],
+        "Tryharder": [
+            {
+                "Id": "1",
+                "Name": "Button",
+                "States": {
+                    "1": "Inactive",
+                    "2": "Normal",
+                    "3": "Hover"
+                }
+            }
+        ],
+        "Userlist": [
+            {
+                "Id": "1",
+                "Name": "Usertile",
+                "States": {
+                    "1": "Normal",
+                    "2": "Selected",
+                    "3": "Hover",
+                    "4": "Selectedhover"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Tilemain"
+            },
+            {
+                "Id": "3",
+                "Name": "Fieldsframe"
+            },
+            {
+                "Id": "4",
+                "Name": "Restrictededit"
+            },
+            {
+                "Id": "5",
+                "Name": "Errorframe"
+            },
+            {
+                "Id": "6",
+                "Name": "Errorgraphic"
+            },
+            {
+                "Id": "7",
+                "Name": "Errormessage"
+            }
+        ],
+        "Userliststyle": [
+            {
+                "Id": "1",
+                "Name": "Usertile"
+            },
+            {
+                "Id": "2",
+                "Name": "Tilemain"
+            },
+            {
+                "Id": "3",
+                "Name": "Fieldsframe"
+            },
+            {
+                "Id": "4",
+                "Name": "Restrictededit"
+            },
+            {
+                "Id": "5",
+                "Name": "Errorframe"
+            },
+            {
+                "Id": "6",
+                "Name": "Errorgraphic"
+            },
+            {
+                "Id": "7",
+                "Name": "Errormessage"
+            }
+        ],
+        "Userpicture": [
+            {
+                "Id": "1",
+                "Name": "Uframe",
+                "States": {
+                    "1": "Credui",
+                    "2": "Usercpl",
+                    "3": "Startmenu"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Picture"
+            }
+        ],
+        "Userpicturestyle": [
+            {
+                "Id": "1",
+                "Name": "Uframe"
+            },
+            {
+                "Id": "2",
+                "Name": "Picture"
+            }
+        ],
+        "Window": [
+            {
+                "Id": "1",
+                "Name": "Caption",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "2",
+                "Name": "Smallcaption",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "3",
+                "Name": "Mincaption",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "4",
+                "Name": "Smallmincaption",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "5",
+                "Name": "Maxcaption",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "6",
+                "Name": "Smallmaxcaption",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "7",
+                "Name": "Frameleft",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "8",
+                "Name": "Frameright",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "9",
+                "Name": "Framebottom",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "10",
+                "Name": "Smallframeleft",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "11",
+                "Name": "Smallframeright",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "12",
+                "Name": "Smallframebottom",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "13",
+                "Name": "Sysbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "14",
+                "Name": "Mdisysbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "15",
+                "Name": "Minbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "16",
+                "Name": "Mdiminbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "17",
+                "Name": "Maxbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "18",
+                "Name": "Closebutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "19",
+                "Name": "Smallclosebutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "20",
+                "Name": "Mdiclosebutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "21",
+                "Name": "Restorebutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "22",
+                "Name": "Mdirestorebutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "23",
+                "Name": "Helpbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "24",
+                "Name": "Mdihelpbutton",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "25",
+                "Name": "Horzscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "26",
+                "Name": "Horzthumb",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "27",
+                "Name": "Vertscroll",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "28",
+                "Name": "Vertthumb",
+                "States": {
+                    "1": "Normal",
+                    "2": "Hot",
+                    "3": "Pushed",
+                    "4": "Disabled"
+                }
+            },
+            {
+                "Id": "29",
+                "Name": "Dialog"
+            },
+            {
+                "Id": "30",
+                "Name": "Captionsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "31",
+                "Name": "Smallcaptionsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive",
+                    "3": "Disabled"
+                }
+            },
+            {
+                "Id": "32",
+                "Name": "Frameleftsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "33",
+                "Name": "Smallframeleftsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "34",
+                "Name": "Framerightsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "35",
+                "Name": "Smallframerightsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "36",
+                "Name": "Framebottomsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "37",
+                "Name": "Smallframebottomsizingtemplate",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            },
+            {
+                "Id": "38",
+                "Name": "Frame",
+                "States": {
+                    "1": "Active",
+                    "2": "Inactive"
+                }
+            }
+        ],
+        "Windowstyle": [
+            {
+                "Id": "1",
+                "Name": "Caption"
+            },
+            {
+                "Id": "2",
+                "Name": "Smallcaption"
+            },
+            {
+                "Id": "3",
+                "Name": "Mincaption"
+            },
+            {
+                "Id": "4",
+                "Name": "Smallmincaption"
+            },
+            {
+                "Id": "5",
+                "Name": "Maxcaption"
+            },
+            {
+                "Id": "6",
+                "Name": "Smallmaxcaption"
+            },
+            {
+                "Id": "7",
+                "Name": "Frameleft"
+            },
+            {
+                "Id": "8",
+                "Name": "Frameright"
+            },
+            {
+                "Id": "9",
+                "Name": "Framebottom"
+            },
+            {
+                "Id": "10",
+                "Name": "Smallframeleft"
+            },
+            {
+                "Id": "11",
+                "Name": "Smallframeright"
+            },
+            {
+                "Id": "12",
+                "Name": "Smallframebottom"
+            },
+            {
+                "Id": "13",
+                "Name": "Sysbutton"
+            },
+            {
+                "Id": "14",
+                "Name": "Mdisysbutton"
+            },
+            {
+                "Id": "15",
+                "Name": "Minbutton"
+            },
+            {
+                "Id": "16",
+                "Name": "Mdiminbutton"
+            },
+            {
+                "Id": "17",
+                "Name": "Maxbutton"
+            },
+            {
+                "Id": "18",
+                "Name": "Closebutton"
+            },
+            {
+                "Id": "19",
+                "Name": "Smallclosebutton"
+            },
+            {
+                "Id": "20",
+                "Name": "Mdiclosebutton"
+            },
+            {
+                "Id": "21",
+                "Name": "Restorebutton"
+            },
+            {
+                "Id": "22",
+                "Name": "Mdirestorebutton"
+            },
+            {
+                "Id": "23",
+                "Name": "Helpbutton"
+            },
+            {
+                "Id": "24",
+                "Name": "Mdihelpbutton"
+            },
+            {
+                "Id": "25",
+                "Name": "Horzscroll"
+            },
+            {
+                "Id": "26",
+                "Name": "Horzthumb"
+            },
+            {
+                "Id": "27",
+                "Name": "Vertscroll"
+            },
+            {
+                "Id": "28",
+                "Name": "Vertthumb"
+            },
+            {
+                "Id": "29",
+                "Name": "Dialog"
+            },
+            {
+                "Id": "30",
+                "Name": "Captionsizingtemplate"
+            },
+            {
+                "Id": "31",
+                "Name": "Smallcaptionsizingtemplate"
+            },
+            {
+                "Id": "32",
+                "Name": "Frameleftsizingtemplate"
+            },
+            {
+                "Id": "33",
+                "Name": "Smallframeleftsizingtemplate"
+            },
+            {
+                "Id": "34",
+                "Name": "Framerightsizingtemplate"
+            },
+            {
+                "Id": "35",
+                "Name": "Smallframerightsizingtemplate"
+            },
+            {
+                "Id": "36",
+                "Name": "Framebottomsizingtemplate"
+            },
+            {
+                "Id": "37",
+                "Name": "Smallframebottomsizingtemplate"
+            },
+            {
+                "Id": "38",
+                "Name": "Frame"
+            }
+        ]
+    },
+    "Description": "Generated with stbl2qmsstyles.",
+    "Name": "Windows Vista Beta 2 definitions",
+    "TargetStandard": "WinVistaB2"
+}
