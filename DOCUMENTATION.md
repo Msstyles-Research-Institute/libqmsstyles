@@ -79,6 +79,14 @@ XP's version is 0x0300 (3). Longhorn and later's version is 0x0400 (4).
 
 TODO
 
+### STREAM/BLOB
+
+A resource containing miscellaneous data that isn't necessarily images.
+
+In Longhorn builds, this resource contains stuff like DirectX mesh data (D3DXSTREAM), BAML data (BAMLSTREAM) and PNG data (PNGSTREAM).
+
+In Vista and later, it only seems to contain DWMWindow's ATLASIMAGE.
+
 ## Structure
 
 The visual style structure is as follows:
