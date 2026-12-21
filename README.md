@@ -14,12 +14,12 @@ This library has been tested in Qt 6.11.
 
 ## Installation
 
-This library depends on [LibWres](https://github.com/The-Evil-Ass-Fountain-Openers/LibWres), so make sure to install it before installing LibQmsstyles.
+This library depends on [LibWres](https://github.com/Msstyles-Research-Institute/LibWres), so make sure to install it before installing LibQmsstyles.
 
-1. Clone this repository with ``git clone --depth=1 https://github.com/The-Evil-Ass-Fountain-Openers/libqmsstyles.git``, or by downloading the source code directly from the ``Code`` button.
+1. Clone this repository with ``git clone --depth=1 https://github.com/Msstyles-Research-Institute/libqmsstyles.git``, or by downloading the source code directly from the ``Code`` button.
 2. Within the repository folder, run ``bash install.sh`` in a terminal. You can also pass ``--build-tool`` to build the msstyles tool.
 
-## Screenshots
+## Screenshots (qmsstylestool)
 
 ![Longhorn 4074 Jade Radiobutton](screenshots/LH4074Jade_Radiobutton.png)
 
