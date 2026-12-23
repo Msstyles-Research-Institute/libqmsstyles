@@ -21,6 +21,7 @@
 #include <QLoggingCategory>
 #include <QHash>
 #include <QFont>
+#include <QMetaEnum>
 
 #include <wres/winlibrary.h>
 
@@ -950,6 +951,12 @@ int Style::idForClass(QString name)
     }
 
     return id;
+}
+
+PropertyId Style::idForProperty(QString property)
+{
+    QString name("PID_" + property);
+    return (PropertyId)QMetaEnum::fromType<PropertyId>().keyToValue(name.toUtf8().constData());
 }
 
 Class *Style::getClass(int classID)

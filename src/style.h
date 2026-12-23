@@ -46,6 +46,7 @@ public:
     const QHash<int, QString> &stringTable() const;
 
     int idForClass(QString name);
+    PropertyId idForProperty(QString property);
 
     Class *getClass(int classID);
     Part *getPart(int classID, int partID);
