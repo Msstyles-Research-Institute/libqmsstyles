@@ -6,6 +6,8 @@
 
 #include "property.h"
 
+#include "transitiondurations.h"
+
 namespace Qmsstyles
 {
 
@@ -36,6 +38,14 @@ Property::Property(PropertyId name, PropertyId type, int resourceId)
     : QObject(nullptr)
     , d(std::make_unique<PropertyPrivate>(name, type, resourceId, this))
 {
+}
+
+Property::~Property()
+{
+    if (d->variant.canConvert<TransitionDurations *>()) {
+        delete d->variant.value<TransitionDurations *>();
+    }
+    d.reset();
 }
 
 PropertyId Property::name() const
@@ -103,6 +113,10 @@ public:
 PropertiesHandler::PropertiesHandler(QObject *parent)
     : QObject(parent)
     , d(std::make_unique<PropertiesHandlerPrivate>(this))
+{
+}
+
+PropertiesHandler::~PropertiesHandler()
 {
 }
 

@@ -10,6 +10,7 @@
 #include "part.h"
 #include "state.h"
 #include "property.h"
+#include "transitiondurations.h"
 #include "definitions_p.h"
 
 #include <QFileInfo>
@@ -325,7 +326,7 @@ public:
     {
         switch (property->type())
         {
-            case PID_INTLIST: { // TODO: treat TRANSITIONDURATIONS a little differently
+            case PID_INTLIST: {
                 QList<int> list;
 
                 int count = qFromLittleEndian<int>(data.sliced(0, 4).constData());
@@ -333,7 +334,11 @@ public:
                     list.append(qFromLittleEndian<int>(data.sliced(i * 4, 4).constData()));
                 }
 
-                property->setVariant(QVariant::fromValue(list));
+                if (property->name() == PID_TRANSITIONDURATIONS && standard >= SS_WINVISTA) {
+                    property->setVariant(QVariant::fromValue(new TransitionDurations(list)));
+                } else {
+                    property->setVariant(QVariant::fromValue(list));
+                }
                 break;
             }
 

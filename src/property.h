@@ -27,6 +27,7 @@ class QMSSTYLES_EXPORT Property : public QObject
     Q_OBJECT
 public:
     Property(PropertyId name, PropertyId type, int resourceId);
+    ~Property();
 
     PropertyId name() const;
     void setName(PropertyId name);
@@ -53,6 +54,7 @@ public:
     using Ptr = QPointer<PropertiesHandler>;
 
     PropertiesHandler(QObject *parent = nullptr);
+    ~PropertiesHandler();
 
     QList<Property *> internalList() const;
 

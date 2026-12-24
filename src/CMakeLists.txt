@@ -6,8 +6,11 @@ set(qmsstyles_SRCS
     state.cpp
     property.cpp
     definitions.cpp
+
     # because of Q_NAMESPACE
     symbols.h
+
+    transitiondurations.cpp
 )
 
 # library
@@ -40,6 +43,7 @@ install(
         state.h
         property.h
         symbols.h
+        transitiondurations.h
     DESTINATION
         ${CMAKE_INSTALL_INCLUDEDIR}/qmsstyles
 )
